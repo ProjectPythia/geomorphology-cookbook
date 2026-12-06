@@ -16,7 +16,7 @@
             &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width,
                 initial-scale=1.0, maximum-scale=1.0, user-scalable=no&quot; /&gt;
             &lt;style&gt;
-                #map_8cffaae0cfc2cb502958e40cb63f4c43 {
+                #map_8e6a821bf1feeb9cda65f1c875902fd9 {
                     position: relative;
                     width: 100.0vw;
                     height: 100.0vh;
@@ -258,14 +258,14 @@
 &lt;body&gt;
     
     
-            &lt;div class=&quot;folium-map&quot; id=&quot;map_8cffaae0cfc2cb502958e40cb63f4c43&quot; &gt;&lt;/div&gt;
+            &lt;div class=&quot;folium-map&quot; id=&quot;map_8e6a821bf1feeb9cda65f1c875902fd9&quot; &gt;&lt;/div&gt;
         
 &lt;/body&gt;
 &lt;script&gt;
     
     
-            var map_8cffaae0cfc2cb502958e40cb63f4c43 = L.map(
-                &quot;map_8cffaae0cfc2cb502958e40cb63f4c43&quot;,
+            var map_8e6a821bf1feeb9cda65f1c875902fd9 = L.map(
+                &quot;map_8e6a821bf1feeb9cda65f1c875902fd9&quot;,
                 {
                     center: [-20.26394035076446, 133.3418515395377],
                     crs: L.CRS.EPSG3857,
@@ -282,7 +282,7 @@
 
         
     
-            var tile_layer_8823c50d1834272b7f877c91f5a3fdce = L.tileLayer(
+            var tile_layer_e530a9f918b7efbc5765057719f1f710 = L.tileLayer(
                 &quot;https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png&quot;,
                 {
   &quot;minZoom&quot;: 0,
@@ -299,17 +299,17 @@
             );
         
     
-            tile_layer_8823c50d1834272b7f877c91f5a3fdce.addTo(map_8cffaae0cfc2cb502958e40cb63f4c43);
+            tile_layer_e530a9f918b7efbc5765057719f1f710.addTo(map_8e6a821bf1feeb9cda65f1c875902fd9);
         
     
-        function geo_json_18b7734c9d64efa8400651aed8bc9905_styler(feature) {
+        function geo_json_ef58b4502698c6032167f184dbfdb1f0_styler(feature) {
             switch(feature.id) {
                 default:
                     return {&quot;fillOpacity&quot;: 0.2, &quot;weight&quot;: 2};
             }
         }
 
-        function geo_json_18b7734c9d64efa8400651aed8bc9905_onEachFeature(feature, layer) {
+        function geo_json_ef58b4502698c6032167f184dbfdb1f0_onEachFeature(feature, layer) {
             (function propagate(parent){
                 if (typeof parent.eachLayer !== &quot;function&quot;) {return;}
                 parent.eachLayer(function (child) {
@@ -321,23 +321,23 @@
             layer.on({
             });
         };
-        var geo_json_18b7734c9d64efa8400651aed8bc9905 = L.geoJson(null, {
-                onEachFeature: geo_json_18b7734c9d64efa8400651aed8bc9905_onEachFeature,
+        var geo_json_ef58b4502698c6032167f184dbfdb1f0 = L.geoJson(null, {
+                onEachFeature: geo_json_ef58b4502698c6032167f184dbfdb1f0_onEachFeature,
             
-                style: geo_json_18b7734c9d64efa8400651aed8bc9905_styler,
+                style: geo_json_ef58b4502698c6032167f184dbfdb1f0_styler,
             ...{
 }
         });
 
-        function geo_json_18b7734c9d64efa8400651aed8bc9905_add (data) {
-            geo_json_18b7734c9d64efa8400651aed8bc9905
+        function geo_json_ef58b4502698c6032167f184dbfdb1f0_add (data) {
+            geo_json_ef58b4502698c6032167f184dbfdb1f0
                 .addData(data);
         }
-            geo_json_18b7734c9d64efa8400651aed8bc9905_add({&quot;bbox&quot;: [159.15529620564848, -26.87928885286035, 159.61591888879914, -26.501093962698366], &quot;features&quot;: [{&quot;bbox&quot;: [159.15529620564848, -26.87928885286035, 159.61591888879914, -26.501093962698366], &quot;geometry&quot;: {&quot;coordinates&quot;: [[[159.61591888879914, -26.878032561934056], [159.61389600155903, -26.501093962698366], [159.15529620564848, -26.50232991315198], [159.155807968762, -26.87928885286035], [159.61591888879914, -26.878032561934056]]], &quot;type&quot;: &quot;Polygon&quot;}, &quot;id&quot;: &quot;0&quot;, &quot;properties&quot;: {}, &quot;type&quot;: &quot;Feature&quot;}], &quot;type&quot;: &quot;FeatureCollection&quot;});
+            geo_json_ef58b4502698c6032167f184dbfdb1f0_add({&quot;bbox&quot;: [159.15529620564848, -26.87928885286035, 159.61591888879914, -26.501093962698366], &quot;features&quot;: [{&quot;bbox&quot;: [159.15529620564848, -26.87928885286035, 159.61591888879914, -26.501093962698366], &quot;geometry&quot;: {&quot;coordinates&quot;: [[[159.61591888879914, -26.878032561934056], [159.61389600155903, -26.501093962698366], [159.15529620564848, -26.50232991315198], [159.155807968762, -26.87928885286035], [159.61591888879914, -26.878032561934056]]], &quot;type&quot;: &quot;Polygon&quot;}, &quot;id&quot;: &quot;0&quot;, &quot;properties&quot;: {}, &quot;type&quot;: &quot;Feature&quot;}], &quot;type&quot;: &quot;FeatureCollection&quot;});
 
         
     
-            geo_json_18b7734c9d64efa8400651aed8bc9905.bindTooltip(
+            geo_json_ef58b4502698c6032167f184dbfdb1f0.bindTooltip(
                 `&lt;div&gt;
                      Gifford Canyon raster footprint
                  &lt;/div&gt;`,
@@ -347,34 +347,34 @@
             );
         
     
-            geo_json_18b7734c9d64efa8400651aed8bc9905.addTo(map_8cffaae0cfc2cb502958e40cb63f4c43);
+            geo_json_ef58b4502698c6032167f184dbfdb1f0.addTo(map_8e6a821bf1feeb9cda65f1c875902fd9);
         
     
-            var marker_efd46837062ba785f71c1e1f48ec4423 = L.marker(
+            var marker_1bd539b6ddfdd10980f75eb85cd7493f = L.marker(
                 [-26.690289667057385, 159.38522846433298],
                 {
 }
-            ).addTo(map_8cffaae0cfc2cb502958e40cb63f4c43);
+            ).addTo(map_8e6a821bf1feeb9cda65f1c875902fd9);
         
     
-        var popup_d37bf89cc3ed93830ede5bfa3dcb52de = L.popup({
+        var popup_22a08b6fa0cd69db5c8069f1391e4905 = L.popup({
   &quot;maxWidth&quot;: 450,
 });
 
         
             
-                var html_c7ded7e99096df2a058fdc26c046e7ea = $(`&lt;div id=&quot;html_c7ded7e99096df2a058fdc26c046e7ea&quot; style=&quot;width: 100.0%; height: 100.0%;&quot;&gt;     &lt;b&gt;Gifford Canyon&lt;/b&gt;&lt;br&gt;     CRS: EPSG:32757&lt;br&gt;     Bounds: BoundingBox(left=515475.0, bottom=7026925.0, right=561175.0, top=7068675.0)&lt;br&gt;     Resolution: 50.00 m, 50.00 m&lt;br&gt;     Shape: (835, 914)&lt;br&gt;     Width × height: 914 × 835&lt;br&gt;     Bands: 1&lt;br&gt;     Data type: float32&lt;br&gt;     NoData: 3.3999999521443642e+38     &lt;/div&gt;`)[0];
-                popup_d37bf89cc3ed93830ede5bfa3dcb52de.setContent(html_c7ded7e99096df2a058fdc26c046e7ea);
+                var html_19ad69757900b8f2c4345e9efde53ff9 = $(`&lt;div id=&quot;html_19ad69757900b8f2c4345e9efde53ff9&quot; style=&quot;width: 100.0%; height: 100.0%;&quot;&gt;     &lt;b&gt;Gifford Canyon&lt;/b&gt;&lt;br&gt;     CRS: EPSG:32757&lt;br&gt;     Bounds: BoundingBox(left=515475.0, bottom=7026925.0, right=561175.0, top=7068675.0)&lt;br&gt;     Resolution: 50.00 m, 50.00 m&lt;br&gt;     Shape: (835, 914)&lt;br&gt;     Width × height: 914 × 835&lt;br&gt;     Bands: 1&lt;br&gt;     Data type: float32&lt;br&gt;     NoData: 3.3999999521443642e+38     &lt;/div&gt;`)[0];
+                popup_22a08b6fa0cd69db5c8069f1391e4905.setContent(html_19ad69757900b8f2c4345e9efde53ff9);
             
         
 
-        marker_efd46837062ba785f71c1e1f48ec4423.bindPopup(popup_d37bf89cc3ed93830ede5bfa3dcb52de)
+        marker_1bd539b6ddfdd10980f75eb85cd7493f.bindPopup(popup_22a08b6fa0cd69db5c8069f1391e4905)
         ;
 
         
     
     
-            marker_efd46837062ba785f71c1e1f48ec4423.bindTooltip(
+            marker_1bd539b6ddfdd10980f75eb85cd7493f.bindTooltip(
                 `&lt;div&gt;
                      Gifford Canyon
                  &lt;/div&gt;`,
@@ -384,14 +384,14 @@
             );
         
     
-        function geo_json_7224922fba600ecb75a971b95266f5d8_styler(feature) {
+        function geo_json_ee2f3b1fa5266b704e806f40bcb100a0_styler(feature) {
             switch(feature.id) {
                 default:
                     return {&quot;fillOpacity&quot;: 0.2, &quot;weight&quot;: 2};
             }
         }
 
-        function geo_json_7224922fba600ecb75a971b95266f5d8_onEachFeature(feature, layer) {
+        function geo_json_ee2f3b1fa5266b704e806f40bcb100a0_onEachFeature(feature, layer) {
             (function propagate(parent){
                 if (typeof parent.eachLayer !== &quot;function&quot;) {return;}
                 parent.eachLayer(function (child) {
@@ -403,23 +403,23 @@
             layer.on({
             });
         };
-        var geo_json_7224922fba600ecb75a971b95266f5d8 = L.geoJson(null, {
-                onEachFeature: geo_json_7224922fba600ecb75a971b95266f5d8_onEachFeature,
+        var geo_json_ee2f3b1fa5266b704e806f40bcb100a0 = L.geoJson(null, {
+                onEachFeature: geo_json_ee2f3b1fa5266b704e806f40bcb100a0_onEachFeature,
             
-                style: geo_json_7224922fba600ecb75a971b95266f5d8_styler,
+                style: geo_json_ee2f3b1fa5266b704e806f40bcb100a0_styler,
             ...{
 }
         });
 
-        function geo_json_7224922fba600ecb75a971b95266f5d8_add (data) {
-            geo_json_7224922fba600ecb75a971b95266f5d8
+        function geo_json_ee2f3b1fa5266b704e806f40bcb100a0_add (data) {
+            geo_json_ee2f3b1fa5266b704e806f40bcb100a0
                 .addData(data);
         }
-            geo_json_7224922fba600ecb75a971b95266f5d8_add({&quot;bbox&quot;: [126.99999142665641, -11.41325998452583, 127.04890403432447, -11.387407826453787], &quot;features&quot;: [{&quot;bbox&quot;: [126.99999142665641, -11.41325998452583, 127.04890403432447, -11.387407826453787], &quot;geometry&quot;: {&quot;coordinates&quot;: [[[127.04872981768102, -11.41325998452583], [127.04890403432447, -11.38773529423489], [127.00016998785988, -11.387407826453787], [126.99999142665641, -11.41293176375184], [127.04872981768102, -11.41325998452583]]], &quot;type&quot;: &quot;Polygon&quot;}, &quot;id&quot;: &quot;0&quot;, &quot;properties&quot;: {}, &quot;type&quot;: &quot;Feature&quot;}], &quot;type&quot;: &quot;FeatureCollection&quot;});
+            geo_json_ee2f3b1fa5266b704e806f40bcb100a0_add({&quot;bbox&quot;: [126.99999142665641, -11.41325998452583, 127.04890403432447, -11.387407826453787], &quot;features&quot;: [{&quot;bbox&quot;: [126.99999142665641, -11.41325998452583, 127.04890403432447, -11.387407826453787], &quot;geometry&quot;: {&quot;coordinates&quot;: [[[127.04872981768102, -11.41325998452583], [127.04890403432447, -11.38773529423489], [127.00016998785988, -11.387407826453787], [126.99999142665641, -11.41293176375184], [127.04872981768102, -11.41325998452583]]], &quot;type&quot;: &quot;Polygon&quot;}, &quot;id&quot;: &quot;0&quot;, &quot;properties&quot;: {}, &quot;type&quot;: &quot;Feature&quot;}], &quot;type&quot;: &quot;FeatureCollection&quot;});
 
         
     
-            geo_json_7224922fba600ecb75a971b95266f5d8.bindTooltip(
+            geo_json_ee2f3b1fa5266b704e806f40bcb100a0.bindTooltip(
                 `&lt;div&gt;
                      Oceanic Shoals raster footprint
                  &lt;/div&gt;`,
@@ -429,34 +429,34 @@
             );
         
     
-            geo_json_7224922fba600ecb75a971b95266f5d8.addTo(map_8cffaae0cfc2cb502958e40cb63f4c43);
+            geo_json_ee2f3b1fa5266b704e806f40bcb100a0.addTo(map_8e6a821bf1feeb9cda65f1c875902fd9);
         
     
-            var marker_782be5c6d5c734fe3ef852498411db37 = L.marker(
+            var marker_185a16dc3216626ab4d755b11044b013 = L.marker(
                 [-11.400333907846957, 127.02444893047692],
                 {
 }
-            ).addTo(map_8cffaae0cfc2cb502958e40cb63f4c43);
+            ).addTo(map_8e6a821bf1feeb9cda65f1c875902fd9);
         
     
-        var popup_eed15d311754fc58d016ade512c49bd3 = L.popup({
+        var popup_ef2349f565fcca338c4e099b8320110c = L.popup({
   &quot;maxWidth&quot;: 450,
 });
 
         
             
-                var html_09b57c4002e686f846f081333706b29e = $(`&lt;div id=&quot;html_09b57c4002e686f846f081333706b29e&quot; style=&quot;width: 100.0%; height: 100.0%;&quot;&gt;     &lt;b&gt;Oceanic Shoals&lt;/b&gt;&lt;br&gt;     CRS: EPSG:32752&lt;br&gt;     Bounds: BoundingBox(left=281780.0, bottom=8737608.0, right=287100.0, top=8740432.0)&lt;br&gt;     Resolution: 2.00 m, 2.00 m&lt;br&gt;     Shape: (1412, 2660)&lt;br&gt;     Width × height: 2660 × 1412&lt;br&gt;     Bands: 1&lt;br&gt;     Data type: float32&lt;br&gt;     NoData: 3.3999999521443642e+38     &lt;/div&gt;`)[0];
-                popup_eed15d311754fc58d016ade512c49bd3.setContent(html_09b57c4002e686f846f081333706b29e);
+                var html_b0fcc8e49ed3b82729828b863d5e3459 = $(`&lt;div id=&quot;html_b0fcc8e49ed3b82729828b863d5e3459&quot; style=&quot;width: 100.0%; height: 100.0%;&quot;&gt;     &lt;b&gt;Oceanic Shoals&lt;/b&gt;&lt;br&gt;     CRS: EPSG:32752&lt;br&gt;     Bounds: BoundingBox(left=281780.0, bottom=8737608.0, right=287100.0, top=8740432.0)&lt;br&gt;     Resolution: 2.00 m, 2.00 m&lt;br&gt;     Shape: (1412, 2660)&lt;br&gt;     Width × height: 2660 × 1412&lt;br&gt;     Bands: 1&lt;br&gt;     Data type: float32&lt;br&gt;     NoData: 3.3999999521443642e+38     &lt;/div&gt;`)[0];
+                popup_ef2349f565fcca338c4e099b8320110c.setContent(html_b0fcc8e49ed3b82729828b863d5e3459);
             
         
 
-        marker_782be5c6d5c734fe3ef852498411db37.bindPopup(popup_eed15d311754fc58d016ade512c49bd3)
+        marker_185a16dc3216626ab4d755b11044b013.bindPopup(popup_ef2349f565fcca338c4e099b8320110c)
         ;
 
         
     
     
-            marker_782be5c6d5c734fe3ef852498411db37.bindTooltip(
+            marker_185a16dc3216626ab4d755b11044b013.bindTooltip(
                 `&lt;div&gt;
                      Oceanic Shoals
                  &lt;/div&gt;`,
@@ -466,14 +466,14 @@
             );
         
     
-        function geo_json_f449849179dad5fa0fde645ae51a1fcd_styler(feature) {
+        function geo_json_72c9d6e5d20db8b59f73ec2a051b177f_styler(feature) {
             switch(feature.id) {
                 default:
                     return {&quot;fillOpacity&quot;: 0.2, &quot;weight&quot;: 2};
             }
         }
 
-        function geo_json_f449849179dad5fa0fde645ae51a1fcd_onEachFeature(feature, layer) {
+        function geo_json_72c9d6e5d20db8b59f73ec2a051b177f_onEachFeature(feature, layer) {
             (function propagate(parent){
                 if (typeof parent.eachLayer !== &quot;function&quot;) {return;}
                 parent.eachLayer(function (child) {
@@ -485,23 +485,23 @@
             layer.on({
             });
         };
-        var geo_json_f449849179dad5fa0fde645ae51a1fcd = L.geoJson(null, {
-                onEachFeature: geo_json_f449849179dad5fa0fde645ae51a1fcd_onEachFeature,
+        var geo_json_72c9d6e5d20db8b59f73ec2a051b177f = L.geoJson(null, {
+                onEachFeature: geo_json_72c9d6e5d20db8b59f73ec2a051b177f_onEachFeature,
             
-                style: geo_json_f449849179dad5fa0fde645ae51a1fcd_styler,
+                style: geo_json_72c9d6e5d20db8b59f73ec2a051b177f_styler,
             ...{
 }
         });
 
-        function geo_json_f449849179dad5fa0fde645ae51a1fcd_add (data) {
-            geo_json_f449849179dad5fa0fde645ae51a1fcd
+        function geo_json_72c9d6e5d20db8b59f73ec2a051b177f_add (data) {
+            geo_json_72c9d6e5d20db8b59f73ec2a051b177f
                 .addData(data);
         }
-            geo_json_f449849179dad5fa0fde645ae51a1fcd_add({&quot;bbox&quot;: [113.58661966228203, -22.728360751009717, 113.64514621700218, -22.67403197701755], &quot;features&quot;: [{&quot;bbox&quot;: [113.58661966228203, -22.728360751009717, 113.64514621700218, -22.67403197701755], &quot;geometry&quot;: {&quot;coordinates&quot;: [[[113.64514621700218, -22.727418659465393], [113.64412052317066, -22.67403197701755], [113.58661966228203, -22.674971614500215], [113.58762311202818, -22.728360751009717], [113.64514621700218, -22.727418659465393]]], &quot;type&quot;: &quot;Polygon&quot;}, &quot;id&quot;: &quot;0&quot;, &quot;properties&quot;: {}, &quot;type&quot;: &quot;Feature&quot;}], &quot;type&quot;: &quot;FeatureCollection&quot;});
+            geo_json_72c9d6e5d20db8b59f73ec2a051b177f_add({&quot;bbox&quot;: [113.58661966228203, -22.728360751009717, 113.64514621700218, -22.67403197701755], &quot;features&quot;: [{&quot;bbox&quot;: [113.58661966228203, -22.728360751009717, 113.64514621700218, -22.67403197701755], &quot;geometry&quot;: {&quot;coordinates&quot;: [[[113.64514621700218, -22.727418659465393], [113.64412052317066, -22.67403197701755], [113.58661966228203, -22.674971614500215], [113.58762311202818, -22.728360751009717], [113.64514621700218, -22.727418659465393]]], &quot;type&quot;: &quot;Polygon&quot;}, &quot;id&quot;: &quot;0&quot;, &quot;properties&quot;: {}, &quot;type&quot;: &quot;Feature&quot;}], &quot;type&quot;: &quot;FeatureCollection&quot;});
 
         
     
-            geo_json_f449849179dad5fa0fde645ae51a1fcd.bindTooltip(
+            geo_json_72c9d6e5d20db8b59f73ec2a051b177f.bindTooltip(
                 `&lt;div&gt;
                      Point Cloates raster footprint
                  &lt;/div&gt;`,
@@ -511,34 +511,34 @@
             );
         
     
-            geo_json_f449849179dad5fa0fde645ae51a1fcd.addTo(map_8cffaae0cfc2cb502958e40cb63f4c43);
+            geo_json_72c9d6e5d20db8b59f73ec2a051b177f.addTo(map_8e6a821bf1feeb9cda65f1c875902fd9);
         
     
-            var marker_d00c7755fa104f3d338fb8e21df0b77e = L.marker(
+            var marker_d4a28e195baf998d879f051694337b60 = L.marker(
                 [-22.70119747738904, 113.6158772238032],
                 {
 }
-            ).addTo(map_8cffaae0cfc2cb502958e40cb63f4c43);
+            ).addTo(map_8e6a821bf1feeb9cda65f1c875902fd9);
         
     
-        var popup_7298839cd52c3c76a7eb25e6048cbfbc = L.popup({
+        var popup_e6abad05d3a92122a693f539198fba91 = L.popup({
   &quot;maxWidth&quot;: 450,
 });
 
         
             
-                var html_ef50c34a6909f33c0a531c801bbed4c7 = $(`&lt;div id=&quot;html_ef50c34a6909f33c0a531c801bbed4c7&quot; style=&quot;width: 100.0%; height: 100.0%;&quot;&gt;     &lt;b&gt;Point Cloates&lt;/b&gt;&lt;br&gt;     CRS: EPSG:32749&lt;br&gt;     Bounds: BoundingBox(left=765775.04, bottom=7484230.26, right=771688.04, top=7490146.26)&lt;br&gt;     Resolution: 3.00 m, 3.00 m&lt;br&gt;     Shape: (1972, 1971)&lt;br&gt;     Width × height: 1971 × 1972&lt;br&gt;     Bands: 1&lt;br&gt;     Data type: float32&lt;br&gt;     NoData: 3.3999999521443642e+38     &lt;/div&gt;`)[0];
-                popup_7298839cd52c3c76a7eb25e6048cbfbc.setContent(html_ef50c34a6909f33c0a531c801bbed4c7);
+                var html_de18fe32f3b9b833aa40bef0d0a073a1 = $(`&lt;div id=&quot;html_de18fe32f3b9b833aa40bef0d0a073a1&quot; style=&quot;width: 100.0%; height: 100.0%;&quot;&gt;     &lt;b&gt;Point Cloates&lt;/b&gt;&lt;br&gt;     CRS: EPSG:32749&lt;br&gt;     Bounds: BoundingBox(left=765775.04, bottom=7484230.26, right=771688.04, top=7490146.26)&lt;br&gt;     Resolution: 3.00 m, 3.00 m&lt;br&gt;     Shape: (1972, 1971)&lt;br&gt;     Width × height: 1971 × 1972&lt;br&gt;     Bands: 1&lt;br&gt;     Data type: float32&lt;br&gt;     NoData: 3.3999999521443642e+38     &lt;/div&gt;`)[0];
+                popup_e6abad05d3a92122a693f539198fba91.setContent(html_de18fe32f3b9b833aa40bef0d0a073a1);
             
         
 
-        marker_d00c7755fa104f3d338fb8e21df0b77e.bindPopup(popup_7298839cd52c3c76a7eb25e6048cbfbc)
+        marker_d4a28e195baf998d879f051694337b60.bindPopup(popup_e6abad05d3a92122a693f539198fba91)
         ;
 
         
     
     
-            marker_d00c7755fa104f3d338fb8e21df0b77e.bindTooltip(
+            marker_d4a28e195baf998d879f051694337b60.bindTooltip(
                 `&lt;div&gt;
                      Point Cloates
                  &lt;/div&gt;`,
@@ -548,25 +548,25 @@
             );
         
     
-            var layer_control_f4c0279978e3f2634cf3e6b1737e3699_layers = {
+            var layer_control_db5371f71b9bd01ae4d5b34933d8307a_layers = {
                 base_layers : {
-                    &quot;cartodbpositron&quot; : tile_layer_8823c50d1834272b7f877c91f5a3fdce,
+                    &quot;cartodbpositron&quot; : tile_layer_e530a9f918b7efbc5765057719f1f710,
                 },
                 overlays :  {
-                    &quot;Gifford Canyon&quot; : geo_json_18b7734c9d64efa8400651aed8bc9905,
-                    &quot;Oceanic Shoals&quot; : geo_json_7224922fba600ecb75a971b95266f5d8,
-                    &quot;Point Cloates&quot; : geo_json_f449849179dad5fa0fde645ae51a1fcd,
+                    &quot;Gifford Canyon&quot; : geo_json_ef58b4502698c6032167f184dbfdb1f0,
+                    &quot;Oceanic Shoals&quot; : geo_json_ee2f3b1fa5266b704e806f40bcb100a0,
+                    &quot;Point Cloates&quot; : geo_json_72c9d6e5d20db8b59f73ec2a051b177f,
                 },
             };
-            let layer_control_f4c0279978e3f2634cf3e6b1737e3699 = L.control.layers(
-                layer_control_f4c0279978e3f2634cf3e6b1737e3699_layers.base_layers,
-                layer_control_f4c0279978e3f2634cf3e6b1737e3699_layers.overlays,
+            let layer_control_db5371f71b9bd01ae4d5b34933d8307a = L.control.layers(
+                layer_control_db5371f71b9bd01ae4d5b34933d8307a_layers.base_layers,
+                layer_control_db5371f71b9bd01ae4d5b34933d8307a_layers.overlays,
                 {
   &quot;position&quot;: &quot;topright&quot;,
   &quot;collapsed&quot;: true,
   &quot;autoZIndex&quot;: true,
 }
-            ).addTo(map_8cffaae0cfc2cb502958e40cb63f4c43);
+            ).addTo(map_8e6a821bf1feeb9cda65f1c875902fd9);
 
         
 &lt;/script&gt;
